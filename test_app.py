@@ -1,4 +1,4 @@
-from app import app, add
+from app import app, add, subtract
 
 
 def test_add():
@@ -7,3 +7,7 @@ def test_add():
 
 def test_home():
     assert app.test_client().get("/").status_code == 200
+
+
+def test_subtract():
+    assert subtract(5, 3) == 2
